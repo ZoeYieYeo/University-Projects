@@ -11,6 +11,7 @@
 
 <div>
   <h2>2. Objective</h2>
+  <p>The aim of this project is to be able to:</p>
   <ul>
     <li>Perform Open-Source Intelligence (OSINT) to identify publicly available information associated with a target username.</li>
     <li>Identify web server information through HTTP response headers and banner grabbing.</li>
