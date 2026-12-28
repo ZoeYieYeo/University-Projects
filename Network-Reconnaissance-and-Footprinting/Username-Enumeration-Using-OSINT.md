@@ -43,7 +43,7 @@
   </p>
 
   <p>
-    However just another disclaimer that: Sherlock should only be used for legitimate purposes, such as authorized security assessments and research involving publicly available information. 
+    Finally just another disclaimer that: Sherlock should only be used for legitimate purposes, such as authorized security assessments and research involving publicly available information as such. 
     Using these tools to stalk, harass or expose someone's private information would raise serious ethical and privacy concerns.
   </p>
 </div>
